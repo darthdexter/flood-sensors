@@ -1,0 +1,23 @@
+This repository uses two licenses, matching the two kinds of content in it.
+
+## Hardware designs (node enclosures, schematics, BOMs)
+
+Licensed under the CERN Open Hardware Licence Version 2 - Strongly
+Reciprocal (CERN-OHL-S-2.0). Designs and modifications must be shared under
+the same license.
+
+Full legal text: https://ohwr.org/cern_ohl_s_v2.txt
+
+## Firmware and software (sensor firmware, alert-routing code)
+
+Licensed under the GNU General Public License v3.0 or later
+(GPL-3.0-or-later). There is no warranty, to the extent permitted by law.
+
+Full legal text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+## Documentation (this repo's docs/ folder, README)
+
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Copyright (c) 2026 Communitech contributors.
